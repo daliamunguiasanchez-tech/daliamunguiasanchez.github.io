@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+    <title>Portafolio</title>
+    <meta charset="utf-8">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+    <script src="parallax-ef"></script>
+    <script src="https://code.jquery.com/jquery-migrate-1.2.1.min.js"></script>
+    <script type="text/javascript">
+        $(document).ready(function(){
+       $("#alternar-panel-oculto").toggle(
+       
+           function(e){
+               $("#panel-oculto").slideDown();
+               $(this).text("VER MENOS");
+               e.preventDefault();
+           },
+           
+           function(e){
+               $("#panel-oculto").slideUp();
+               $(this).text("VER MÁS");
+               e.preventDefault();     
+           } 
+         );
+        });
+        
+        $(window).on('load', function(){
+            $('#slider').nivoSlider();
+        });
+        
+        $(document).ready(function(){
+            $("input").focus(function(){ 
+                $(this).css("background-color", "#cccccc")
+            });
+            
+            $("input").blur(function(){
+                $(this).css("background-color", "#ffffff")
+            });
+        });
+        
+        $(document).ready(function(){
+            $("#menu-act").on("click",function(){
+            $("#nav-oculto").toggle("slow");    
+            });
+        }); 
+   
+    </script>
+    <script src="jquery.nivo.slider.js"></script>
+    <link rel="stylesheet" href="nivo-slider.css">
+    <link rel="stylesheet" href="themes/default/default.css">   
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css"> 
+    <link rel="stylesheet" href="animate.css"> 
+    <link rel="stylesheet" href="main.css">
+    <link rel="shorcut icon" href="icon/favicon.ico">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
+    </head>
+    <body id="body-parallax">
+        
+        <img src="icon/menu.svg" class="col-md-2 peque2" id="menu-act">
+        <nav class="padding-grande fondo-nav text-center" id="nav-oculto" style="display: none;">
+            <ul class="no-bullet" style="margin-top: -37px;">
+            <li class="col-md-2"><a href="index.html"><img src="icon/favicon%20identidad%20visual.png"class="peque"></a></li>
+            <li class="col-md-4"><a href="nosotros.html">NOSOTROS</a></li>
+            <li class="col-md-4"><a href="contacto.html">CONTACTO</a></li>
+            </ul>
+        </nav>
+       <br>
+        <h1 class="font-subtitle text-center" style=" color: palevioletred; margin-top: 120px; padding-bottom: 60px;">señaletica halloween –––––––––––––––––––––––––––––––––</h1>
+       <section class="text-center animated slideInLeft" style="margin-top: 60px; padding-bottom: 10px; border-radius: 10px;">
+             <div class="col-md-4 centrado">
+               <article> 
+                 <img src="img/luz.png" class="imglg" >
+                 <p class="font-totext">Apagar la luz</p>
+               </article>
+             </div>
+             
+            <div class="col-md-4 centrado">
+               <article> 
+                 <img src="img/silencio.png" class="imglg">
+                 <p class="font-totext">Guardar silencio</p>
+               </article>
+             </div>
+            
+             <div class="col-md-4 centrado">
+               <article>
+                  <img src="img/prohibir-paso.png"class="imglg">
+                  <p class="font-totext">Áreas restringidas </p>
+               </article>
+             </div>
+             <div style="margin-bottom: 10px; margin-top: 60px; text-align: end; margin-right: 60px;">
+         <button class="button-c"><a href="#" id="alternar-panel-oculto">VER MÁS</a></button>
+        </div>
+        </section>
+        <section class="text-center" style="display: none; margin-top: 30px; padding: 10px; padding-bottom: 60px" id="panel-oculto">
+             <div class="col-md-4 centrado">
+               <article> 
+                 <img src="img/emergencia.png" class="imglg">
+                 <p class="font-totext">Salidas de emergencias </p>
+               </article>
+                <article style="margin-top: 60px;"> 
+                 <img src="img/general.png" class="imglg">
+                 <p class="font-totext">Señal para ubicar baños </p>
+               </article>
+             </div>
+            <div class="col-md-4 centrado">
+               <article> 
+                 <img src="img/extintor.png" class="imglg">
+                 <p class="font-totext">Señaletica extintor</p>
+               </article>
+                 <article style="margin-top: 60px;"> 
+                 <img src="img/alimento.png" class="imglg">
+                 <p class="font-totext">No introducir alimentos a los edificios </p>
+               </article>
+                
+             </div>
+             <div class="col-md-4 centrado">
+               <article>
+                  <img src="img/escaleras.png" class="imglg">
+                  <p class="font-totext">Escaleras para emergencias</p>
+               </article>
+                 
+                  <article style="margin-top: 60px;">
+                  <img src="img/papel.png" class="imglg">
+                  <p class="font-totext">Evitar desperdiciar papel</p>
+               </article>
+             </div> 
+        </section>
+        
+
+        <br>
+
+
+        <div class="slider-wrapper theme-default animated flash" style="margin-left: 70px; margin-right: 70px; margin-top: 60px;">
+            <div id="slider" class="nivoSlider">
+            <img src="img/fotovidrio.jpg" title="Foto del producto">
+            <img src="img/foto%20estatua.jpg" title="Foto estatua">
+            <img src="img/fotoflores.jpg" title="Tríptico-díptico">
+            </div>
+        </div>
+        
+        
+        
+        <div style="padding-bottom: 1px; padding-top: 1px; background-color: cornflowerblue; margin-top: 50px;">.</div>
+        <footer style="padding-bottom: 130px;">
+          <div class="text-center">
+            <article class="col-md-4">
+                <p>Fotografia </p>
+                <p>señaletica</p>
+                <p>Diseño</p>
+            </article>
+
+            <article class="col-md-4">
+                <img src="icon/logo%20blanco.png" style="width: 100px; height: auto">
+                <p class="font-totext">All Rights Reserved ©</p>
+            </article>
+            <article class="col-md-4">
+              <a href="https://www.facebook.com/share/1Mthrhf2XU/" target="_blank"><img src="icon/facebook-logo-button.png"></a>
+             
+              <a href="https://www.instagram.com/marely_7078?igsh=MTk4N25pb3FsNW5jdQ==" target="_blank"><img src="icon/instagram-logo.png"></a> 
+            </article>
+          </div>
+        </footer>
+    </body>
+</html>
+    
+    
